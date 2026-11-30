@@ -1,380 +1,788 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Beautique — Nail, Hair, Spa & Gym. A luxurious beauty and wellness experience.">
-  <title>Beautique | Beauty, Wellness & Ritual</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Beautique Salon | Beauty, Wellness & You</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 
-  <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <!-- LANGUAGE SELECTION -->
-  <div class="language-overlay" id="languageOverlay">
+<!-- LANGUAGE SELECTOR -->
+
+<div class="language-overlay" id="languageOverlay">
+
     <div class="language-box">
 
-      <span class="brand-mark">B</span>
-      <p class="eyebrow">BEAUTIQUE</p>
+        <div class="language-logo">B</div>
 
-      <h2 id="welcomeTitle">Welcome to Beautique</h2>
-      <p id="welcomeText">Please choose your language</p>
+        <p class="eyebrow">BEAUTY · WELLNESS · YOU</p>
 
-      <button class="language-option" data-language="en">
-        <span class="language-flag">🇬🇧</span>
-        <span class="language-name">English</span>
-      </button>
+        <h1>Welcome to Beautique</h1>
 
-      <button class="language-option" data-language="ar">
-        <span class="language-flag">🇸🇦</span>
-        <span class="language-name">العربية</span>
-      </button>
+        <p class="language-description">
+            Please select your preferred language.
+        </p>
+
+        <button class="language-option" data-language="en">
+            🇬🇧 English
+        </button>
+
+        <button class="language-option" data-language="ar">
+            🇸🇦 العربية
+        </button>
 
     </div>
-  </div>
 
-  <!-- TOP ANNOUNCEMENT -->
-  <div class="announcement">
-    A moment for yourself. A ritual of beauty. <span>✦</span>
-  </div>
+</div>
 
-  <!-- HEADER -->
-  <header class="site-header" id="top">
 
-    <a class="brand" href="#top">
-      <span class="brand-mark">B</span>
+<!-- ANNOUNCEMENT -->
 
-      <span class="brand-name">
-        BEAUTIQUE
-        <small>NAIL · HAIR · SPA · GYM</small>
-      </span>
+<div class="announcement">
+
+    <span id="announcementText">
+        A moment for yourself. A ritual of beauty. ✦
+    </span>
+
+</div>
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <a href="#home" class="brand">
+
+        <div class="brand-symbol">B</div>
+
+        <div class="brand-name">
+
+            <span>BEAUTIQUE</span>
+
+            <small>NAIL · HAIR · SPA · GYM</small>
+
+        </div>
+
     </a>
 
-    <button class="language-switch" id="languageSwitch" type="button">
-      🇸🇦 العربية
+
+    <button class="menu-toggle" id="menuToggle">
+        ☰
     </button>
 
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      ☰
-    </button>
 
-    <nav class="navigation">
-      <a href="#about">Our Story</a>
-      <a href="#services">Services</a>
-      <a href="#experience">The Experience</a>
-      <a href="#gift">Gift Cards</a>
-      <a class="nav-book" href="#booking">Book an Appointment</a>
+    <nav class="navigation" id="navigation">
+
+        <a href="#story" data-translate="navStory">Our Story</a>
+
+        <a href="#services" data-translate="navServices">Services</a>
+
+        <a href="#experience" data-translate="navExperience">The Experience</a>
+
+        <a href="#giftcards" data-translate="navGift">Gift Cards</a>
+
+        <a href="#location" data-translate="navLocation">Find Us</a>
+
+        <a href="#booking" class="nav-book" data-translate="navBook">
+            Book an Appointment
+        </a>
+
     </nav>
 
-  </header>
 
-  <!-- MAIN WEBSITE -->
-  <main>
+    <button class="language-switch" id="languageSwitch">
+        🇸🇦 العربية
+    </button>
 
-    <!-- HERO -->
-    <section class="hero">
+</header>
 
-      <div class="hero-image"></div>
 
-      <div class="hero-content">
+<!-- HERO -->
 
-        <p class="eyebrow light">BEAUTY · WELLNESS · YOU</p>
+<section class="hero" id="home">
 
-        <h1>
-          Where beauty<br>
-          <em>becomes a ritual.</em>
+    <div class="hero-content">
+
+        <p class="eyebrow" data-translate="heroEyebrow">
+            BEAUTY · WELLNESS · YOU
+        </p>
+
+        <h1 data-translate="heroTitle">
+            Where beauty<br>
+            <em>becomes a ritual.</em>
         </h1>
 
-        <p class="hero-copy">
-          An elevated escape designed to help you slow down,
-          feel renewed and leave glowing.
+        <p class="hero-copy" data-translate="heroCopy">
+            An elevated escape designed to help you slow down,
+            feel renewed and leave glowing.
         </p>
 
         <div class="hero-actions">
-          <a class="button button-light" href="#services">
-            Explore our services
-          </a>
 
-          <a class="text-link light" href="#booking">
-            Reserve your moment ↗
-          </a>
+            <a href="#services" class="button button-light" data-translate="heroButton">
+                Explore our services
+            </a>
+
+            <a href="#booking" class="text-link" data-translate="heroLink">
+                Reserve your moment ↗
+            </a>
+
         </div>
 
-      </div>
+    </div>
 
-      <div class="hero-side-note">
+    <div class="hero-side-note" data-translate="heroSide">
         YOUR SANCTUARY FOR SELF-CARE
-      </div>
+    </div>
 
-    </section>
+</section>
 
-    <!-- ABOUT -->
-    <section class="intro section" id="about">
 
-      <div class="intro-label">
-        <span>01</span> OUR PHILOSOPHY
-      </div>
+<!-- OUR STORY -->
 
-      <div class="intro-main">
+<section class="story section" id="story">
 
-        <p class="eyebrow">WELCOME TO BEAUTIQUE</p>
+    <div class="story-label">
 
-        <h2>
-          Beauty is more than<br>
-          what you <em>see.</em>
-        </h2>
+        <span>01</span>
 
-      </div>
-
-      <div class="intro-copy">
-
-        <p>
-          Discover a considered world of beauty and wellbeing.
-          From the finishing touch of a perfect manicure to
-          restorative spa rituals and energising movement,
-          every detail is designed around you.
+        <p data-translate="storyLabel">
+            OUR PHILOSOPHY
         </p>
 
-        <a class="text-link dark" href="#experience">
-          Discover Beautique ↗
-        </a>
+    </div>
 
-      </div>
 
-    </section>
+    <div class="story-content">
 
-    <!-- SERVICES -->
-    <section class="services section" id="services">
+        <div class="story-heading">
 
-      <div class="section-heading">
+            <p class="eyebrow" data-translate="storyEyebrow">
+                WELCOME TO BEAUTIQUE
+            </p>
+
+            <h2 data-translate="storyTitle">
+                Beauty is more than<br>
+                what you <em>see.</em>
+            </h2>
+
+        </div>
+
+
+        <div class="story-description">
+
+            <p data-translate="storyCopy">
+                Discover a considered world of beauty and wellbeing.
+                From the finishing touch of a perfect manicure to
+                restorative spa rituals and energising movement,
+                every detail is designed around you.
+            </p>
+
+            <a href="#experience" class="text-link" data-translate="storyLink">
+                Discover Beautique ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services section" id="services">
+
+    <div class="section-heading">
+
+        <p class="eyebrow" data-translate="servicesEyebrow">
+            THE BEAUTIQUE MENU
+        </p>
+
+        <h2 data-translate="servicesTitle">
+            Our <em>services</em>
+        </h2>
+
+        <p class="section-note" data-translate="servicesCopy">
+            Explore our treatments, rituals<br>
+            and little moments of luxury.
+        </p>
+
+    </div>
+
+
+    <!-- CATEGORY BUTTONS -->
+
+    <div class="service-tabs" id="serviceTabs"></div>
+
+
+    <!-- SERVICE CARDS -->
+
+    <div class="service-grid" id="serviceGrid"></div>
+
+
+    <p class="price-note" data-translate="priceNote">
+        Prices are shown in Saudi Riyals (SR).
+        Prices marked "from" may vary.
+    </p>
+
+</section>
+
+
+<!-- SHOPPING BASKET -->
+
+<section class="basket-section section" id="basket">
+
+    <div class="basket-heading">
 
         <div>
-          <p class="eyebrow">THE BEAUTIQUE MENU</p>
-          <h2>Our <em>services</em></h2>
+
+            <p class="eyebrow" data-translate="basketEyebrow">
+                YOUR BEAUTIQUE SELECTION
+            </p>
+
+            <h2 data-translate="basketTitle">
+                Your <em>basket</em>
+            </h2>
+
         </div>
 
-        <p class="section-note">
-          Explore our treatments, rituals<br>
-          and little moments of luxury.
-        </p>
+        <div class="basket-count" id="basketCount">
+            0 items
+        </div>
 
-      </div>
+    </div>
 
-      <div class="service-tabs" id="serviceTabs"></div>
 
-      <div class="service-grid" id="serviceGrid"></div>
+    <div class="basket-content" id="basketContent">
 
-      <p class="price-note">
-        Prices shown in Saudi Riyals (SR). Services marked “from”
-        may vary according to hair length, style or treatment requirements.
-      </p>
+        <div class="basket-empty" id="basketEmpty">
 
-    </section>
+            <p data-translate="basketEmpty">
+                Your basket is currently empty.
+                Explore our services and add something you love.
+            </p>
 
-    <!-- EXPERIENCE -->
-    <section class="feature" id="experience">
+            <a href="#services" class="button button-dark" data-translate="basketExplore">
+                Explore services
+            </a>
 
-      <div class="feature-photo"></div>
+        </div>
 
-      <div class="feature-panel">
+    </div>
 
-        <p class="eyebrow">THE BEAUTIQUE EXPERIENCE</p>
 
-        <h2>
-          A little luxury.<br>
-          <em>A lot of you.</em>
-        </h2>
+    <div class="basket-summary" id="basketSummary">
 
-        <p>
-          Soft lighting, thoughtful details, and a menu created
-          to make every visit feel like a reset. Come for a treatment.
-          Stay for the feeling.
-        </p>
+        <div class="basket-total-row">
 
-        <a class="button button-outline" href="#booking">
-          Plan your visit
+            <span data-translate="basketTotal">Total</span>
+
+            <strong id="basketTotal">0 SR</strong>
+
+        </div>
+
+        <a href="#booking" class="button button-dark" data-translate="basketCheckout">
+            Continue to booking
         </a>
 
-      </div>
+    </div>
 
-    </section>
+</section>
 
-    <!-- GIFT CARDS -->
-    <section class="gift section" id="gift">
 
-      <div class="gift-copy">
+<!-- EXPERIENCE -->
 
-        <p class="eyebrow">GIVE THE GIFT OF BEAUTY</p>
+<section class="experience section" id="experience">
 
-        <h2>
-          Thoughtful gifts.<br>
-          <em>Beautiful moments.</em>
-        </h2>
+    <div class="experience-image"></div>
 
-        <p>
-          Celebrate birthdays, brides, graduations or simply
-          someone who deserves a little care.
+
+    <div class="experience-content">
+
+        <p class="eyebrow" data-translate="experienceEyebrow">
+            THE BEAUTIQUE EXPERIENCE
         </p>
 
-      </div>
+        <h2 data-translate="experienceTitle">
+            A little luxury.<br>
+            <em>A lot of you.</em>
+        </h2>
 
-      <div class="gift-cards">
+        <p data-translate="experienceCopy">
+            Soft lighting, thoughtful details, and a menu created
+            to make every visit feel like a reset.
+            Come for a treatment. Stay for the feeling.
+        </p>
 
-        <article class="gift-card">
-          <span>01 / GIFT</span>
-          <h3>Gift Card + Welcoming Treat</h3>
-          <p>35 SR</p>
-        </article>
+        <a href="#booking" class="text-link" data-translate="experienceLink">
+            Plan your visit ↗
+        </a>
 
-        <article class="gift-card">
-          <span>02 / CELEBRATION</span>
-          <h3>Birthday Package</h3>
-          <p>45 SR</p>
-        </article>
+    </div>
 
-        <article class="gift-card">
-          <span>03 / BRIDAL</span>
-          <h3>Bride Package</h3>
-          <p>45 SR</p>
-        </article>
+</section>
 
-        <article class="gift-card">
-          <span>04 / ACHIEVEMENT</span>
-          <h3>Graduation Package</h3>
-          <p>45 SR</p>
-        </article>
 
-      </div>
+<!-- GIFT CARDS -->
 
-      <p class="gift-footnote">
+<section class="gift-section section" id="giftcards">
+
+    <div class="gift-content">
+
+        <p class="eyebrow" data-translate="giftEyebrow">
+            GIVE THE GIFT OF BEAUTY
+        </p>
+
+        <h2 data-translate="giftTitle">
+            Thoughtful gifts.<br>
+            <em>Beautiful moments.</em>
+        </h2>
+
+        <p data-translate="giftCopy">
+            Celebrate birthdays, brides, graduations or
+            simply someone who deserves a little care.
+        </p>
+
+    </div>
+
+
+    <div class="gift-grid">
+
+        <div class="gift-card">
+
+            <span>01 / GIFT</span>
+
+            <h3 data-translate="gift1">Gift Card + Welcoming Treat</h3>
+
+            <p>35 SR</p>
+
+        </div>
+
+
+        <div class="gift-card">
+
+            <span>02 / CELEBRATION</span>
+
+            <h3 data-translate="gift2">Birthday Package</h3>
+
+            <p>45 SR</p>
+
+        </div>
+
+
+        <div class="gift-card">
+
+            <span>03 / BRIDAL</span>
+
+            <h3 data-translate="gift3">Bride Package</h3>
+
+            <p>45 SR</p>
+
+        </div>
+
+
+        <div class="gift-card">
+
+            <span>04 / ACHIEVEMENT</span>
+
+            <h3 data-translate="gift4">Graduation Package</h3>
+
+            <p>45 SR</p>
+
+        </div>
+
+    </div>
+
+
+    <p class="gift-footnote" data-translate="giftFoot">
         Cake or flower orders should be arranged at least 24 hours in advance.
-      </p>
+    </p>
 
-    </section>
+</section>
 
-    <!-- BOOKING -->
-    <section class="booking section" id="booking">
 
-      <div class="booking-intro">
+<!-- BOOKING -->
 
-        <p class="eyebrow">YOUR MOMENT STARTS HERE</p>
+<section class="booking section" id="booking">
 
-        <h2>
-          Make time for<br>
-          <em>yourself.</em>
+    <div class="booking-intro">
+
+        <p class="eyebrow" data-translate="bookingEyebrow">
+            YOUR MOMENT STARTS HERE
+        </p>
+
+        <h2 data-translate="bookingTitle">
+            Make time for<br>
+            <em>yourself.</em>
         </h2>
 
-        <p>
-          Send us your preferred treatment and time.
-          Our team can confirm your appointment details.
+        <p data-translate="bookingCopy">
+            Select your services and preferred appointment details.
+            Send your request directly to us through WhatsApp.
         </p>
+
 
         <div class="booking-detail">
-          <span>✦</span>
-          <p>
-            Choose your treatment<br>
-            Tell us your preferred date<br>
-            We'll get back to you to confirm
-          </p>
-        </div>
 
-      </div>
+            <div class="detail-number">01</div>
 
-      <form class="booking-form" id="bookingForm">
-
-        <div class="form-row">
-
-          <label>
-            Your name
-            <input name="name" type="text" placeholder="Full name" required>
-          </label>
-
-          <label>
-            Phone number
-            <input name="phone" type="tel" placeholder="+966 ..." required>
-          </label>
+            <p data-translate="bookingSteps">
+                Choose your treatments<br>
+                Tell us your preferred date<br>
+                Send your booking via WhatsApp
+            </p>
 
         </div>
 
-        <div class="form-row">
+    </div>
 
-          <label>
-            Service category
-            <select name="category" id="bookingCategory" required></select>
-          </label>
 
-          <label>
-            Preferred date
-            <input name="date" type="date" required>
-          </label>
-
-        </div>
+    <form class="booking-form" id="bookingForm">
 
         <label>
-          Preferred time
-          <select name="time" required>
-            <option value="">Select a time</option>
-            <option>Morning</option>
-            <option>Afternoon</option>
-            <option>Evening</option>
-          </select>
+
+            <span data-translate="labelName">Your name</span>
+
+            <input
+                type="text"
+                name="name"
+                id="customerName"
+                placeholder="Full name"
+                required
+            >
+
         </label>
+
 
         <label>
-          Anything you'd like us to know?
-          <textarea name="notes" rows="3" placeholder="Optional notes"></textarea>
+
+            <span data-translate="labelPhone">Phone number</span>
+
+            <input
+                type="tel"
+                name="phone"
+                id="customerPhone"
+                placeholder="+966 ..."
+                required
+            >
+
         </label>
 
-        <button class="button button-dark" type="submit">
-          Request an appointment ↗
+
+        <label>
+
+            <span data-translate="labelDate">Preferred date</span>
+
+            <input
+                type="date"
+                name="date"
+                id="bookingDate"
+                required
+            >
+
+        </label>
+
+
+        <label>
+
+            <span data-translate="labelTime">Preferred time</span>
+
+            <select name="time" id="bookingTime" required>
+
+                <option value="" data-translate="timeDefault">
+                    Select a time
+                </option>
+
+                <option value="Morning" data-translate="timeMorning">
+                    Morning
+                </option>
+
+                <option value="Afternoon" data-translate="timeAfternoon">
+                    Afternoon
+                </option>
+
+                <option value="Evening" data-translate="timeEvening">
+                    Evening
+                </option>
+
+                <option value="Flexible" data-translate="timeFlexible">
+                    Flexible
+                </option>
+
+            </select>
+
+        </label>
+
+
+        <label class="full-field">
+
+            <span data-translate="labelNotes">
+                Anything you'd like us to know?
+            </span>
+
+            <textarea
+                name="notes"
+                id="bookingNotes"
+                rows="4"
+                placeholder="Optional notes"
+            ></textarea>
+
+        </label>
+
+
+        <div class="form-order" id="formOrder">
+
+            <p data-translate="formOrderTitle">
+                Your selected services
+            </p>
+
+            <div id="formOrderItems">
+                <p class="form-order-empty" data-translate="formOrderEmpty">
+                    No services selected yet.
+                </p>
+            </div>
+
+            <div class="form-order-total">
+
+                <span data-translate="basketTotal">Total</span>
+
+                <strong id="formTotal">0 SR</strong>
+
+            </div>
+
+        </div>
+
+
+        <button class="button button-dark submit-button" type="submit">
+
+            <span data-translate="submitButton">
+                Book via WhatsApp ↗
+            </span>
+
         </button>
 
-        <p class="form-message" id="formMessage"></p>
 
-        <small class="form-disclaimer">
-          Demo form: connect this form to the salon's booking system,
-          WhatsApp or email to receive real requests.
-        </small>
+        <p class="form-disclaimer" data-translate="disclaimer">
+            Your booking is a request and will be confirmed by the salon through WhatsApp.
+        </p>
 
-      </form>
+    </form>
 
-    </section>
+</section>
 
-  </main>
 
-  <!-- FOOTER -->
-  <footer class="footer">
+<!-- LOCATION -->
 
-    <div class="footer-brand">
-      <span class="brand-mark">B</span>
+<section class="location-section section" id="location">
 
-      <span class="brand-name">
-        BEAUTIQUE
-        <small>NAIL · HAIR · SPA · GYM</small>
-      </span>
+    <div class="location-content">
+
+        <p class="eyebrow" data-translate="locationEyebrow">
+            COME VISIT US
+        </p>
+
+        <h2 data-translate="locationTitle">
+            Find your way<br>
+            <em>to Beautique.</em>
+        </h2>
+
+        <p class="location-description" data-translate="locationCopy">
+            We look forward to welcoming you.
+            Visit us in Tabuk, Saudi Arabia.
+        </p>
+
+
+        <div class="location-details">
+
+            <div class="location-item">
+
+                <span class="location-icon">⌖</span>
+
+                <div>
+
+                    <strong data-translate="locationName">
+                        Beautique Salon
+                    </strong>
+
+                    <p data-translate="locationAddress">
+                        Tabuk, Saudi Arabia
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="location-item">
+
+                <span class="location-icon">☎</span>
+
+                <div>
+
+                    <strong data-translate="locationPhone">
+                        Contact us
+                    </strong>
+
+                    <p>+966 53 545 5949</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <a
+            href="https://www.google.com/maps/place/%D8%B5%D8%A7%D9%84%D9%88%D9%86+%D8%A8%D9%8A%D9%88%D8%AA%D9%8A%D9%83+BEAUTIQUE+SALON%E2%80%AD/@28.4767929,36.4976303,18z/data=!4m6!3m5!1s0x15a9b12564725a59:0x7dea843bcc333d1b!8m2!3d28.4767929!4d36.4985167!16s%2Fg%2F11srmc7s20?entry=ttu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button-dark"
+            data-translate="locationButton"
+        >
+            Open in Google Maps ↗
+        </a>
+
     </div>
+
+
+    <div class="map-container">
+
+        <iframe
+            src="https://maps.google.com/maps?q=28.4767929,36.4985167&z=17&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Beautique Salon location on Google Maps"
+        ></iframe>
+
+    </div>
+
+</section>
+
+
+<!-- SOCIAL MEDIA -->
+
+<section class="social-section">
+
+    <p class="eyebrow" data-translate="socialEyebrow">
+        STAY CONNECTED
+    </p>
+
+    <h2 data-translate="socialTitle">
+        Follow our <em>world.</em>
+    </h2>
+
+    <p data-translate="socialCopy">
+        Beauty inspiration, salon moments and a little everyday luxury.
+    </p>
+
+
+    <div class="social-links">
+
+        <a
+            href="https://www.instagram.com/beautique.tabuk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+        >
+
+            <span class="social-icon">◎</span>
+
+            <span>Instagram</span>
+
+            <span class="social-arrow">↗</span>
+
+        </a>
+
+
+        <a
+            href="https://www.tiktok.com/@beuatique_salon"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+        >
+
+            <span class="social-icon">♪</span>
+
+            <span>TikTok</span>
+
+            <span class="social-arrow">↗</span>
+
+        </a>
+
+
+        <a
+            href="https://wa.me/966535455949"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+        >
+
+            <span class="social-icon">☏</span>
+
+            <span>WhatsApp</span>
+
+            <span class="social-arrow">↗</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <a href="#home" class="footer-brand">
+
+        <span class="footer-logo">B</span>
+
+        <span>BEAUTIQUE</span>
+
+    </a>
+
+
+    <p data-translate="footerTagline">
+        Beauty. Wellness. A moment for you.
+    </p>
+
 
     <div class="footer-links">
-      <a href="#top">Back to top ↑</a>
-      <a href="#services">Services</a>
-      <a href="#booking">Appointments</a>
+
+        <a href="#services" data-translate="footerServices">Services</a>
+
+        <a href="#booking" data-translate="footerBooking">Appointments</a>
+
+        <a href="#location" data-translate="footerLocation">Location</a>
+
+        <a href="#home" data-translate="footerTop">Back to top ↑</a>
+
     </div>
 
-    <p>Beauty. Wellness. A moment for you.</p>
 
-    <small>
-      © <span id="year"></span> Beautique. All rights reserved.
-    </small>
+    <p class="copyright">
+        © <span id="year"></span> Beautique Salon. All rights reserved.
+    </p>
 
-  </footer>
+</footer>
 
-  <script src="script.js"></script>
+
+<script src="script.js"></script>
 
 </body>
 </html>
