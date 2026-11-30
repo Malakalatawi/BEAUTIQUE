@@ -661,7 +661,7 @@ function renderServices() {
 
         const card = document.createElement("article");
 
-        card.className = "service-card reveal";
+        card.className = "service-card";
 
         card.innerHTML = `
 
