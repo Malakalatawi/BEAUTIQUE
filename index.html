@@ -3,29 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Beautique — Nail, Hair, Spa & Gym. A luxurious beauty and wellness experience.">
   <title>Beautique | Beauty, Wellness & Ritual</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
 
-  <button class="language-switch" id="languageSwitch">
-  العربية
-</button>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+  <!-- LANGUAGE SELECTION -->
+  <div class="language-overlay" id="languageOverlay">
+    <div class="language-box">
+
+      <span class="brand-mark">B</span>
+      <p class="eyebrow">BEAUTIQUE</p>
+
+      <h2 id="welcomeTitle">Welcome to Beautique</h2>
+      <p id="welcomeText">Please choose your language</p>
+
+      <button class="language-option" data-language="en">
+        <span class="language-flag">🇬🇧</span>
+        <span class="language-name">English</span>
+      </button>
+
+      <button class="language-option" data-language="ar">
+        <span class="language-flag">🇸🇦</span>
+        <span class="language-name">العربية</span>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- TOP ANNOUNCEMENT -->
   <div class="announcement">
     A moment for yourself. A ritual of beauty. <span>✦</span>
   </div>
 
+  <!-- HEADER -->
   <header class="site-header" id="top">
 
-    <a class="brand" href="#top" aria-label="Beautique home">
+    <a class="brand" href="#top">
       <span class="brand-mark">B</span>
 
       <span class="brand-name">
@@ -33,6 +55,10 @@
         <small>NAIL · HAIR · SPA · GYM</small>
       </span>
     </a>
+
+    <button class="language-switch" id="languageSwitch" type="button">
+      🇸🇦 العربية
+    </button>
 
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
       ☰
@@ -48,19 +74,17 @@
 
   </header>
 
+  <!-- MAIN WEBSITE -->
   <main>
 
-    <!-- HERO SECTION -->
-
+    <!-- HERO -->
     <section class="hero">
 
       <div class="hero-image"></div>
 
       <div class="hero-content">
 
-        <p class="eyebrow light">
-          BEAUTY · WELLNESS · YOU
-        </p>
+        <p class="eyebrow light">BEAUTY · WELLNESS · YOU</p>
 
         <h1>
           Where beauty<br>
@@ -73,7 +97,6 @@
         </p>
 
         <div class="hero-actions">
-
           <a class="button button-light" href="#services">
             Explore our services
           </a>
@@ -81,7 +104,6 @@
           <a class="text-link light" href="#booking">
             Reserve your moment ↗
           </a>
-
         </div>
 
       </div>
@@ -92,9 +114,7 @@
 
     </section>
 
-
-    <!-- ABOUT SECTION -->
-
+    <!-- ABOUT -->
     <section class="intro section" id="about">
 
       <div class="intro-label">
@@ -103,9 +123,7 @@
 
       <div class="intro-main">
 
-        <p class="eyebrow">
-          WELCOME TO BEAUTIQUE
-        </p>
+        <p class="eyebrow">WELCOME TO BEAUTIQUE</p>
 
         <h2>
           Beauty is more than<br>
@@ -131,19 +149,14 @@
 
     </section>
 
-
-    <!-- SERVICES SECTION -->
-
+    <!-- SERVICES -->
     <section class="services section" id="services">
 
       <div class="section-heading">
 
         <div>
           <p class="eyebrow">THE BEAUTIQUE MENU</p>
-
-          <h2>
-            Our <em>services</em>
-          </h2>
+          <h2>Our <em>services</em></h2>
         </div>
 
         <p class="section-note">
@@ -153,12 +166,7 @@
 
       </div>
 
-      <div
-        class="service-tabs"
-        id="serviceTabs"
-        role="tablist"
-        aria-label="Service categories">
-      </div>
+      <div class="service-tabs" id="serviceTabs"></div>
 
       <div class="service-grid" id="serviceGrid"></div>
 
@@ -169,18 +177,14 @@
 
     </section>
 
-
-    <!-- EXPERIENCE SECTION -->
-
+    <!-- EXPERIENCE -->
     <section class="feature" id="experience">
 
       <div class="feature-photo"></div>
 
       <div class="feature-panel">
 
-        <p class="eyebrow">
-          THE BEAUTIQUE EXPERIENCE
-        </p>
+        <p class="eyebrow">THE BEAUTIQUE EXPERIENCE</p>
 
         <h2>
           A little luxury.<br>
@@ -189,8 +193,8 @@
 
         <p>
           Soft lighting, thoughtful details, and a menu created
-          to make every visit feel like a reset.
-          Come for a treatment. Stay for the feeling.
+          to make every visit feel like a reset. Come for a treatment.
+          Stay for the feeling.
         </p>
 
         <a class="button button-outline" href="#booking">
@@ -201,16 +205,12 @@
 
     </section>
 
-
     <!-- GIFT CARDS -->
-
     <section class="gift section" id="gift">
 
       <div class="gift-copy">
 
-        <p class="eyebrow">
-          GIVE THE GIFT OF BEAUTY
-        </p>
+        <p class="eyebrow">GIVE THE GIFT OF BEAUTY</p>
 
         <h2>
           Thoughtful gifts.<br>
@@ -258,16 +258,12 @@
 
     </section>
 
-
-    <!-- BOOKING SECTION -->
-
+    <!-- BOOKING -->
     <section class="booking section" id="booking">
 
       <div class="booking-intro">
 
-        <p class="eyebrow">
-          YOUR MOMENT STARTS HERE
-        </p>
+        <p class="eyebrow">YOUR MOMENT STARTS HERE</p>
 
         <h2>
           Make time for<br>
@@ -280,19 +276,15 @@
         </p>
 
         <div class="booking-detail">
-
           <span>✦</span>
-
           <p>
             Choose your treatment<br>
             Tell us your preferred date<br>
             We'll get back to you to confirm
           </p>
-
         </div>
 
       </div>
-
 
       <form class="booking-form" id="bookingForm">
 
@@ -300,76 +292,50 @@
 
           <label>
             Your name
-            <input
-              name="name"
-              type="text"
-              placeholder="Full name"
-              required>
+            <input name="name" type="text" placeholder="Full name" required>
           </label>
 
           <label>
             Phone number
-            <input
-              name="phone"
-              type="tel"
-              placeholder="+966 ..."
-              required>
+            <input name="phone" type="tel" placeholder="+966 ..." required>
           </label>
 
         </div>
-
 
         <div class="form-row">
 
           <label>
             Service category
-            <select name="category" id="bookingCategory" required>
-            </select>
+            <select name="category" id="bookingCategory" required></select>
           </label>
 
           <label>
             Preferred date
-            <input
-              name="date"
-              type="date"
-              required>
+            <input name="date" type="date" required>
           </label>
 
         </div>
 
-
         <label>
           Preferred time
-
           <select name="time" required>
-
             <option value="">Select a time</option>
             <option>Morning</option>
             <option>Afternoon</option>
             <option>Evening</option>
-
           </select>
-
         </label>
-
 
         <label>
           Anything you'd like us to know?
-
-          <textarea
-            name="notes"
-            rows="3"
-            placeholder="Optional notes">
-          </textarea>
-
+          <textarea name="notes" rows="3" placeholder="Optional notes"></textarea>
         </label>
-
 
         <button class="button button-dark" type="submit">
           Request an appointment ↗
         </button>
 
-        <p class="form-message" id="formMessage" aria-live="polite"></p>
+        <p class="form-message" id="formMessage"></p>
 
         <small class="form-disclaimer">
           Demo form: connect this form to the salon's booking system,
@@ -382,33 +348,25 @@
 
   </main>
 
-
   <!-- FOOTER -->
-
   <footer class="footer">
 
     <div class="footer-brand">
-
       <span class="brand-mark">B</span>
 
       <span class="brand-name">
         BEAUTIQUE
         <small>NAIL · HAIR · SPA · GYM</small>
       </span>
-
     </div>
 
     <div class="footer-links">
-
       <a href="#top">Back to top ↑</a>
       <a href="#services">Services</a>
       <a href="#booking">Appointments</a>
-
     </div>
 
-    <p>
-      Beauty. Wellness. A moment for you.
-    </p>
+    <p>Beauty. Wellness. A moment for you.</p>
 
     <small>
       © <span id="year"></span> Beautique. All rights reserved.
@@ -416,36 +374,7 @@
 
   </footer>
 
-
   <script src="script.js"></script>
 
 </body>
-
-  <!-- country selector -->
-
-<div class="language-overlay" id="languageOverlay">
-  <div class="language-box">
-    <span class="brand-mark">B</span>
-    <p class="eyebrow">BEAUTIQUE</p>
-    <h2 id="welcomeTitle">Welcome to Beautique</h2>
-    <p id="welcomeText">Please select your country</p>
-
-    <button class="country-option" data-language="en" data-country="Ireland">
-      🇮🇪 <span>Ireland</span> <small>English</small>
-    </button>
-
-    <button class="country-option" data-language="en" data-country="United States">
-      🇺🇸 <span>United States</span> <small>English</small>
-    </button>
-
-    <button class="country-option" data-language="ar" data-country="Saudi Arabia">
-      🇸🇦 <span>Saudi Arabia</span> <small>العربية</small>
-    </button>
-
-    <button class="country-option" data-language="en" data-country="Other">
-      🌍 <span>Other countries</span> <small>English</small>
-    </button>
-  </div>
-</div>
-
 </html>

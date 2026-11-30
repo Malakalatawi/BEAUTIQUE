@@ -1,382 +1,152 @@
-const menuData = {
+// BEAUTIQUE SERVICE MENU
 
+const menuData = {
   "Nails": [
-    ["Classic Manicure", "80 SR"],
-    ["Classic Pedicure", "90 SR"],
-    ["Pedicure (Dry Skin)", "150 SR"],
-    ["Mani / Pedi", "170 SR"],
-    ["Mani / Pedi (VIP)", "350 SR"],
-    ["Manicure (VIP)", "150 SR"],
-    ["Pedicure (VIP)", "200 SR"],
-    ["Polish", "20 SR"],
-    ["Gel Polish", "60 SR"],
-    ["Gel Remover", "120 SR"],
-    ["French Nail", "40 SR"],
-    ["Acrylic", "450 SR"],
-    ["Refill Acrylic", "200 SR"],
-    ["Remove Acrylic", "200 SR"],
-    ["Nails Extension", "150 SR"],
-    ["Stickers", "10 SR"],
-    ["Nail Art (Starting)", "15 SR"],
-    ["Chrome (Full Hand)", "60 SR"]
+    ["Classic Manicure","80 SR"],
+    ["Classic Pedicure","90 SR"],
+    ["Pedicure (Dry Skin)","150 SR"],
+    ["Mani / Pedi","170 SR"],
+    ["Mani / Pedi (VIP)","350 SR"],
+    ["Manicure (VIP)","150 SR"],
+    ["Pedicure (VIP)","200 SR"],
+    ["Polish","20 SR"],
+    ["Gel Polish","60 SR"],
+    ["Gel Remover","120 SR"],
+    ["French Nail","40 SR"],
+    ["Acrylic","450 SR"],
+    ["Refill Acrylic","200 SR"],
+    ["Remove Acrylic","200 SR"],
+    ["Nails Extension","150 SR"],
+    ["Stickers","10 SR"],
+    ["Nail Art (Starting)","15 SR"],
+    ["Chrome (Full Hand)","60 SR"]
   ],
 
   "Hair": [
-    ["Bangs Cut", "30 SR"],
-    ["Hair Ends Cut", "45 SR"],
-    ["Style Cut (Starting)", "100 SR"],
-    ["Short Cut", "150 SR"],
-    ["Classic Blowdry (Starting)", "60 SR"],
-    ["Volume Blowdry (Starting)", "120 SR"],
-    ["Wavy Hair (Starting)", "100 SR"],
-    ["Retro Hair (Starting)", "150 SR"],
-    ["Hair Style (Starting)", "200 SR"],
-    ["Hair Test", "30 SR"],
-    ["Roots Dye (Starting)", "150 SR"],
-    ["One Color Dye (Starting)", "250 SR"],
-    ["Highlight / Lowlight (Starting)", "300 SR"],
-    ["Ransaj Dye (Starting)", "150 SR"],
-    ["Contour", "150 SR"],
-    ["Color Correction (Starting)", "100 SR"]
+    ["Bangs Cut","30 SR"],
+    ["Hair Ends Cut","45 SR"],
+    ["Style Cut (Starting)","100 SR"],
+    ["Short Cut","150 SR"],
+    ["Classic Blowdry (Starting)","60 SR"],
+    ["Volume Blowdry (Starting)","120 SR"],
+    ["Wavy Hair (Starting)","100 SR"],
+    ["Retro Hair (Starting)","150 SR"],
+    ["Hair Style (Starting)","200 SR"],
+    ["Hair Test","30 SR"],
+    ["Roots Dye (Starting)","150 SR"],
+    ["One Color Dye (Starting)","250 SR"],
+    ["Highlight / Lowlight (Starting)","300 SR"],
+    ["Ransaj Dye (Starting)","150 SR"],
+    ["Contour","150 SR"],
+    ["Color Correction (Starting)","100 SR"]
   ],
 
   "Hair Treatments": [
-    ["Hair Wash", "30 SR"],
-    ["Colored Hair Wash", "35 SR"],
-    ["Protein Hair Wash", "35 SR"],
-    ["Kerastase Wash", "45 SR"],
-    ["Collagen Hair Mask", "85 SR"],
-    ["Sider or Hennah", "95 SR"],
-    ["Olaplex Treatment", "150–250 SR"],
-    ["Trendy Treatment", "250–350 SR"],
-    ["K18 Treatment", "250–350 SR"],
-    ["Nano Protein Silk Hair", "600–1,500 SR"],
-    ["Scalp Detox", "250 SR"]
+    ["Hair Wash","30 SR"],
+    ["Colored Hair Wash","35 SR"],
+    ["Protein Hair Wash","35 SR"],
+    ["Kerastase Wash","45 SR"],
+    ["Collagen Hair Mask","85 SR"],
+    ["Sider or Hennah","95 SR"],
+    ["Olaplex Treatment","150–250 SR"],
+    ["Trendy Treatment","250–350 SR"],
+    ["K18 Treatment","250–350 SR"],
+    ["Nano Protein Silk Hair","600–1,500 SR"],
+    ["Scalp Detox","250 SR"]
   ],
 
   "Kids": [
-    ["Classic Manicure", "35 SR"],
-    ["Classic Pedicure", "35 SR"],
-    ["Polish", "10 SR"],
-    ["Nail Stickers", "5 SR"],
-    ["Hair End Cut", "30 SR"],
-    ["Style Cut", "50 SR"],
-    ["Classic Blowdry", "50 SR"],
-    ["Wavy", "80 SR"],
-    ["Hair Style / Braiding", "100 SR"],
-    ["Hair Wash", "25 SR"]
+    ["Classic Manicure","35 SR"],
+    ["Classic Pedicure","35 SR"],
+    ["Polish","10 SR"],
+    ["Nail Stickers","5 SR"],
+    ["Hair End Cut","30 SR"],
+    ["Style Cut","50 SR"],
+    ["Classic Blowdry","50 SR"],
+    ["Wavy","80 SR"],
+    ["Hair Style / Braiding","100 SR"],
+    ["Hair Wash","25 SR"]
   ],
 
   "Massage": [
-    ["Neck & Shoulder Massage · 30 min", "150 SR"],
-    ["Deep Foot Massage · 30 min", "115 SR"],
-    ["Swedish Massage", "250 SR"],
-    ["Ventosa Massage", "250 SR"],
-    ["Pregnancy Massage", "250 SR"],
-    ["Hot Stone Massage", "300 SR"],
-    ["Thai Herbal Massage", "350 SR"],
-    ["Wood Therapy Massage", "400 SR"],
-    ["Therapeutic Massage · 90+ min", "450 SR"]
+    ["Neck & Shoulder Massage · 30 min","150 SR"],
+    ["Deep Foot Massage · 30 min","115 SR"],
+    ["Swedish Massage","250 SR"],
+    ["Ventosa Massage","250 SR"],
+    ["Pregnancy Massage","250 SR"],
+    ["Hot Stone Massage","300 SR"],
+    ["Thai Herbal Massage","350 SR"],
+    ["Wood Therapy Massage","400 SR"],
+    ["Therapeutic Massage · 90+ min","450 SR"]
   ],
 
   "Moroccan Bath": [
-    ["Musk & Rose Moroccan Bath", "350 SR"],
-    ["Nelah Moroccan Bath", "250 SR"],
-    ["Herbals Bath", "250 SR"],
-    ["Bride VIP Bath · hair mask + blowdry", "450 SR"],
-    ["Moroccan Loofah", "50 SR"]
+    ["Musk & Rose Moroccan Bath","350 SR"],
+    ["Nelah Moroccan Bath","250 SR"],
+    ["Herbals Bath","250 SR"],
+    ["Bride VIP Bath · hair mask + blowdry","450 SR"],
+    ["Moroccan Loofah","50 SR"]
   ],
 
   "Lashes & Brows": [
-    ["Cat Eye Lashes", "280 SR"],
-    ["Classic Lashes", "350 SR"],
-    ["Hybrid Lashes (Kyile)", "400 SR"],
-    ["Volume Lashes", "500 SR"],
-    ["Lash Removal", "60 SR"],
-    ["Eyebrow Threads", "60 SR"],
-    ["Eyebrow Threads & Colored", "80 SR"],
-    ["Bleached & Colored", "80 SR"]
+    ["Cat Eye Lashes","280 SR"],
+    ["Classic Lashes","350 SR"],
+    ["Hybrid Lashes (Kyile)","400 SR"],
+    ["Volume Lashes","500 SR"],
+    ["Lash Removal","60 SR"],
+    ["Eyebrow Threads","60 SR"],
+    ["Eyebrow Threads & Colored","80 SR"],
+    ["Bleached & Colored","80 SR"]
   ],
 
   "Wax": [
-    ["Upper Lip Wax", "30 SR"],
-    ["Full Face Wax", "80 SR"],
-    ["Tummy Wax", "50 SR"],
-    ["Back Wax", "50 SR"],
-    ["Under Arm Wax", "50 SR"],
-    ["Full Arms Wax", "100 SR"],
-    ["Full Legs Wax", "120 SR"],
-    ["Half Arm Wax", "50 SR"],
-    ["Half Leg Wax", "60 SR"],
-    ["Bikini Wax", "100 SR"],
-    ["Full Body Wax", "350 SR"]
+    ["Upper Lip Wax","30 SR"],
+    ["Full Face Wax","80 SR"],
+    ["Tummy Wax","50 SR"],
+    ["Back Wax","50 SR"],
+    ["Under Arm Wax","50 SR"],
+    ["Full Arms Wax","100 SR"],
+    ["Full Legs Wax","120 SR"],
+    ["Half Arm Wax","50 SR"],
+    ["Half Leg Wax","60 SR"],
+    ["Bikini Wax","100 SR"],
+    ["Full Body Wax","350 SR"]
   ],
 
   "Gym": [
-    ["1 Month Membership", "350 SR"],
-    ["3 Months · 60 min massage + 20 stop days", "950 SR"],
-    ["6 Months · 60 min massage + private locker + 40 stop days", "1,900 SR"],
-    ["Locker Rental · 1 month", "50 SR"],
-    ["Yoga Class", "90 SR"],
-    ["1 Month Yoga · 2 classes/week", "360 SR"],
-    ["Personal Training", "500 SR"],
-    ["Diet Plans", "100 SR"]
+    ["1 Month Membership","350 SR"],
+    ["3 Months · 60 min massage + 20 stop days","950 SR"],
+    ["6 Months · 60 min massage + private locker + 40 stop days","1,900 SR"],
+    ["Locker Rental · 1 month","50 SR"],
+    ["Yoga Class","90 SR"],
+    ["1 Month Yoga · 2 classes/week","360 SR"],
+    ["Personal Training","500 SR"],
+    ["Diet Plans","100 SR"]
   ],
 
   "Gift Cards": [
-    ["Gift Card + Welcoming Treat", "35 SR"],
-    ["Birthday Package", "45 SR"],
-    ["Bride Package", "45 SR"],
-    ["Graduation Package", "45 SR"]
+    ["Gift Card + Welcoming Treat","35 SR"],
+    ["Birthday Package","45 SR"],
+    ["Bride Package","45 SR"],
+    ["Graduation Package","45 SR"]
   ]
-
 };
 
 
-// Get the HTML elements
+// ELEMENTS
 
 const tabs = document.getElementById("serviceTabs");
-
 const grid = document.getElementById("serviceGrid");
-
 const bookingCategory = document.getElementById("bookingCategory");
-
-
-// Function to display the services
-
-function renderServices(category) {
-
-  grid.innerHTML = "";
-
-  menuData[category].forEach(([name, price]) => {
-
-    const card = document.createElement("article");
-
-    card.className = "service-card reveal";
-
-    card.innerHTML = `
-      <div>
-        <h3>${name}</h3>
-      </div>
-
-      <div class="service-price">
-        ${price}
-      </div>
-    `;
-
-    grid.appendChild(card);
-
-  });
-
-
-  // Highlight the selected category
-
-  document.querySelectorAll(".service-tab").forEach(tab => {
-
-    tab.classList.toggle(
-      "active",
-      tab.dataset.category === category
-    );
-
-    tab.setAttribute(
-      "aria-selected",
-      tab.dataset.category === category ? "true" : "false"
-    );
-
-  });
-
-  observeReveals();
-
-}
-
-
-// Create the category buttons
-
-Object.keys(menuData).forEach((category, index) => {
-
-  const button = document.createElement("button");
-
-  button.className = "service-tab";
-
-  if (index === 0) {
-    button.classList.add("active");
-  }
-
-  button.type = "button";
-
-  button.dataset.category = category;
-
-  button.setAttribute("role", "tab");
-
-  button.setAttribute(
-    "aria-selected",
-    index === 0 ? "true" : "false"
-  );
-
-  button.textContent = category;
-
-
-  // When clicked, show the selected category
-
-  button.addEventListener("click", () => {
-
-    renderServices(category);
-
-  });
-
-
-  tabs.appendChild(button);
-
-
-  // Add the categories to the booking dropdown
-
-  const option = document.createElement("option");
-
-  option.value = category;
-
-  option.textContent = category;
-
-  bookingCategory.appendChild(option);
-
-});
-
-
-// Show Nails when the website first loads
-
-renderServices("Nails");
-
-
-// Mobile navigation menu
-
-const toggle = document.querySelector(".menu-toggle");
-
-const nav = document.querySelector(".navigation");
-
-
-toggle.addEventListener("click", () => {
-
-  const open = nav.classList.toggle("open");
-
-  toggle.setAttribute("aria-expanded", open);
-
-});
-
-
-// Close menu after clicking a navigation link
-
-nav.querySelectorAll("a").forEach(link => {
-
-  link.addEventListener("click", () => {
-
-    nav.classList.remove("open");
-
-    toggle.setAttribute("aria-expanded", "false");
-
-  });
-
-});
-
-
-// Automatically update the copyright year
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-
-// Prevent booking dates in the past
-
-const dateField = document.querySelector('input[name="date"]');
-
-dateField.min = new Date().toISOString().split("T")[0];
-
-
-// Appointment form
-
-document.getElementById("bookingForm").addEventListener(
-  "submit",
-  event => {
-
-    event.preventDefault();
-
-    const data = new FormData(event.currentTarget);
-
-    const message = document.getElementById("formMessage");
-
-    message.textContent =
-      `Thank you, ${data.get("name")}! Your request for ${data.get("category")} has been noted. This demo form does not send bookings yet—connect it to the salon's booking service to receive requests.`;
-
-    event.currentTarget.reset();
-
-  }
-);
-
-
-// Animation for the service cards
-
-function observeReveals() {
-
-  const items = document.querySelectorAll(
-    ".service-card.reveal:not(.visible)"
-  );
-
-
-  // If the browser doesn't support animations
-
-  if (!("IntersectionObserver" in window)) {
-
-    items.forEach(item => {
-
-      item.classList.add("visible");
-
-    });
-
-    return;
-
-  }
-
-
-  // Detect when cards enter the screen
-
-  const observer = new IntersectionObserver(
-    entries => {
-
-      entries.forEach(entry => {
-
-        if (entry.isIntersecting) {
-
-          entry.target.classList.add("visible");
-
-          observer.unobserve(entry.target);
-
-        }
-
-      });
-
-    },
-    {
-      threshold: 0.08
-    }
-  );
-
-
-  items.forEach(item => {
-
-    observer.observe(item);
-
-  });
-
-}
-
-// =====================================
-// BEAUTIQUE LANGUAGE / COUNTRY SYSTEM
-// =====================================
-
 const languageOverlay = document.getElementById("languageOverlay");
 const languageSwitch = document.getElementById("languageSwitch");
 
-let currentLanguage = localStorage.getItem("beautiqueLanguage") || "en";
+let language = localStorage.getItem("beautiqueLanguage") || "en";
+let selectedCategory = "Nails";
 
-// Arabic translations for service categories
+
+// CATEGORY TRANSLATIONS
+
 const categoryArabic = {
   "Nails": "الأظافر",
   "Hair": "الشعر",
@@ -390,7 +160,9 @@ const categoryArabic = {
   "Gift Cards": "بطاقات الهدايا"
 };
 
-// Arabic translations for service names
+
+// SERVICE TRANSLATIONS
+
 const serviceArabic = {
   "Classic Manicure": "مانيكير كلاسيكي",
   "Classic Pedicure": "باديكير كلاسيكي",
@@ -443,7 +215,7 @@ const serviceArabic = {
   "Neck & Shoulder Massage · 30 min": "مساج الرقبة والكتفين · ٣٠ دقيقة",
   "Deep Foot Massage · 30 min": "مساج عميق للقدم · ٣٠ دقيقة",
   "Swedish Massage": "مساج سويدي",
-  "Ventosa Massage": "مساج الفنتوزا",
+  "Ventosa Massage": "مساج كاسات الهواء",
   "Pregnancy Massage": "مساج الحمل",
   "Hot Stone Massage": "مساج الحجر الساخن",
   "Thai Herbal Massage": "مساج الأعشاب التايلندي",
@@ -496,218 +268,728 @@ const serviceArabic = {
   "Hair Style / Braiding": "تسريحة شعر / ضفائر"
 };
 
-// Main website translations
-const pageArabic = {
-  announcement: "لحظة لكِ. طقوس من الجمال.",
-  story: "قصتنا",
-  services: "خدماتنا",
-  experience: "تجربتنا",
-  gifts: "بطاقات الهدايا",
-  book: "احجزي موعدك",
-  eyebrow: "الجمال · العافية · أنتِ",
+
+// WEBSITE TRANSLATIONS
+
+const translations = {
+
+  announcement: "لحظة لكِ. طقوس من الجمال. ✦",
+
+  nav: [
+    "قصتنا",
+    "خدماتنا",
+    "التجربة",
+    "بطاقات الهدايا",
+    "احجزي موعدك"
+  ],
+
+  heroEyebrow: "الجمال · العافية · أنتِ",
   heroTitle: "حيث يصبح الجمال<br><em>طقساً من العناية.</em>",
   heroCopy: "تجربة راقية تمنحكِ لحظات من الراحة والتجدد لتخرجي بإشراقة.",
-  explore: "اكتشفي خدماتنا",
-  reserve: "احجزي لحظتكِ ↗",
-  sideNote: "ملاذكِ للعناية بنفسك",
-  philosophy: "فلسفتنا",
-  welcome: "أهلاً بكِ في بيوتيك",
-  aboutTitle: "الجمال أكثر من<br>مجرد <em>مظهر.</em>",
-  aboutCopy: "اكتشفي عالمًا من الجمال والعناية. من مانيكير مثالي إلى طقوس سبا مريحة وتجارب مليئة بالحيوية، صُممت كل التفاصيل من أجلكِ.",
-  discover: "اكتشفي بيوتيك ↗",
-  menu: "قائمة بيوتيك",
-  serviceTitle: "خدماتنا",
+  heroButton: "اكتشفي خدماتنا",
+  heroLink: "احجزي لحظتكِ ↗",
+  heroSide: "ملاذكِ للعناية بنفسك",
+
+  introLabel: "فلسفتنا",
+  introEyebrow: "أهلاً بكِ في بيوتيك",
+  introTitle: "الجمال أكثر من<br>مجرد <em>مظهر.</em>",
+  introCopy: "اكتشفي عالمًا من الجمال والعناية. من مانيكير مثالي إلى طقوس سبا مريحة وتجارب مليئة بالحيوية، صُممت كل التفاصيل من أجلكِ.",
+  introLink: "اكتشفي بيوتيك ↗",
+
+  menuEyebrow: "قائمة بيوتيك",
+  servicesTitle: "خدماتنا",
   sectionNote: "اكتشفي علاجاتنا وطقوسنا<br>ولحظاتنا الفاخرة.",
   priceNote: "الأسعار بالريال السعودي. قد تختلف الخدمات التي تبدأ بأسعار معينة حسب طول الشعر أو الأسلوب أو متطلبات العلاج.",
-  experienceTitle: "تجربة بيوتيك",
+
+  featureEyebrow: "تجربة بيوتيك",
   featureTitle: "قليل من الفخامة.<br><em>الكثير منكِ.</em>",
   featureCopy: "إضاءة ناعمة وتفاصيل مدروسة وقائمة خدمات تجعل كل زيارة لحظة تجدد. تعالي للعناية، واستمتعي بالشعور.",
-  planVisit: "خططي لزيارتك",
+  featureLink: "خططي لزيارتك",
+
   giftEyebrow: "قدّمي هدية من الجمال",
   giftTitle: "هدايا مميزة.<br><em>لحظات جميلة.</em>",
   giftCopy: "احتفلي بأعياد الميلاد أو العرائس أو التخرج أو ببساطة بشخص يستحق بعض العناية.",
   giftFoot: "يرجى ترتيب طلبات الكيك أو الزهور قبل ٢٤ ساعة على الأقل.",
+
   bookingEyebrow: "لحظتك تبدأ هنا",
   bookingTitle: "امنحي نفسكِ<br><em>وقتاً.</em>",
   bookingCopy: "أرسلي لنا الخدمة والوقت المناسب لكِ، وسيقوم فريقنا بتأكيد تفاصيل موعدك.",
   bookingDetail: "اختاري خدمتكِ<br>حددي التاريخ المناسب<br>وسنتواصل لتأكيد الموعد",
-  name: "الاسم",
-  phone: "رقم الهاتف",
-  category: "نوع الخدمة",
-  date: "التاريخ المفضل",
-  time: "الوقت المفضل",
-  notes: "هل لديكِ أي ملاحظات؟",
-  placeholderName: "الاسم الكامل",
-  placeholderPhone: "+966 ...",
-  placeholderNotes: "ملاحظات اختيارية",
-  selectTime: "اختاري الوقت",
-  morning: "الصباح",
-  afternoon: "بعد الظهر",
-  evening: "المساء",
+
+  labels: [
+    "الاسم",
+    "رقم الهاتف",
+    "نوع الخدمة",
+    "التاريخ المفضل",
+    "الوقت المفضل",
+    "هل لديكِ أي ملاحظات؟"
+  ],
+
+  placeholders: [
+    "الاسم الكامل",
+    "+966 ...",
+    "ملاحظات اختيارية"
+  ],
+
+  times: [
+    "اختاري الوقت",
+    "الصباح",
+    "بعد الظهر",
+    "المساء"
+  ],
+
   submit: "طلب حجز موعد ↗",
-  footerTagline: "الجمال. العافية. لحظة لكِ.",
-  backTop: "العودة للأعلى ↑",
-  appointments: "المواعيد",
+
   disclaimer: "نموذج تجريبي: يجب ربط النموذج بنظام الحجز أو واتساب أو البريد الإلكتروني لاستقبال الطلبات.",
-  thankYou: "شكراً لكِ"
+
+  footerLinks: [
+    "العودة للأعلى ↑",
+    "خدماتنا",
+    "المواعيد"
+  ],
+
+  footerTagline: "الجمال. العافية. لحظة لكِ.",
+
+  giftNames: [
+    "بطاقة هدية مع ضيافة",
+    "باقة عيد الميلاد",
+    "باقة العروس",
+    "باقة التخرج"
+  ],
+
+  giftLabels: [
+    "هدية ٠١",
+    "احتفال ٠٢",
+    "عروس ٠٣",
+    "إنجاز ٠٤"
+  ]
 };
 
-function translateStaticPage() {
-  const isArabic = currentLanguage === "ar";
 
-  document.documentElement.lang = isArabic ? "ar" : "en";
-  document.body.classList.toggle("arabic", isArabic);
-  document.documentElement.dir = isArabic ? "rtl" : "ltr";
+// CREATE SERVICES
 
-  if (!isArabic) {
-    location.reload();
-    return;
-  }
+function renderServices(category) {
 
-  const navLinks = document.querySelectorAll(".navigation a");
-  navLinks[0].textContent = pageArabic.story;
-  navLinks[1].textContent = pageArabic.services;
-  navLinks[2].textContent = pageArabic.experience;
-  navLinks[3].textContent = pageArabic.gifts;
-  navLinks[4].textContent = pageArabic.book;
+    selectedCategory = category;
+    grid.innerHTML = "";
 
-  document.querySelector(".announcement").innerHTML =
-    `${pageArabic.announcement} <span>✦</span>`;
+    menuData[category].forEach(([name, price]) => {
 
-  document.querySelector(".hero .eyebrow").textContent = pageArabic.eyebrow;
-  document.querySelector(".hero h1").innerHTML = pageArabic.heroTitle;
-  document.querySelector(".hero-copy").textContent = pageArabic.heroCopy;
-  document.querySelector(".hero-actions .button").textContent = pageArabic.explore;
-  document.querySelector(".hero-actions .text-link").textContent = pageArabic.reserve;
-  document.querySelector(".hero-side-note").textContent = pageArabic.sideNote;
+        const card = document.createElement("article");
+        card.className = "service-card reveal";
 
-  document.querySelector(".intro-label").innerHTML =
-    `<span>01</span> ${pageArabic.philosophy}`;
-  document.querySelector(".intro-main .eyebrow").textContent = pageArabic.welcome;
-  document.querySelector(".intro-main h2").innerHTML = pageArabic.aboutTitle;
-  document.querySelector(".intro-copy p").textContent = pageArabic.aboutCopy;
-  document.querySelector(".intro-copy a").textContent = pageArabic.discover;
+        const translated =
+            language === "ar"
+            ? (serviceArabic[name] || name)
+            : name;
 
-  document.querySelector(".section-heading .eyebrow").textContent = pageArabic.menu;
-  document.querySelector(".section-heading h2").innerHTML = pageArabic.serviceTitle;
-  document.querySelector(".section-note").innerHTML = pageArabic.sectionNote;
-  document.querySelector(".price-note").textContent = pageArabic.priceNote;
+        card.innerHTML = `
+            <div>
+                <h3>${translated}</h3>
+            </div>
 
-  document.querySelector(".feature-panel .eyebrow").textContent = pageArabic.experienceTitle;
-  document.querySelector(".feature-panel h2").innerHTML = pageArabic.featureTitle;
-  document.querySelector(".feature-panel p:not(.eyebrow)").textContent = pageArabic.featureCopy;
-  document.querySelector(".feature-panel a").textContent = pageArabic.planVisit;
+            <div class="service-price">
+                ${price}
+            </div>
+        `;
 
-  document.querySelector(".gift .eyebrow").textContent = pageArabic.giftEyebrow;
-  document.querySelector(".gift h2").innerHTML = pageArabic.giftTitle;
-  document.querySelector(".gift-copy>p:not(.eyebrow)").textContent = pageArabic.giftCopy;
-  document.querySelector(".gift-footnote").textContent = pageArabic.giftFoot;
+        grid.appendChild(card);
+    });
 
-  document.querySelector(".booking-intro .eyebrow").textContent = pageArabic.bookingEyebrow;
-  document.querySelector(".booking h2").innerHTML = pageArabic.bookingTitle;
-  document.querySelector(".booking-intro>p:not(.eyebrow)").textContent = pageArabic.bookingCopy;
-  document.querySelector(".booking-detail p").innerHTML = pageArabic.bookingDetail;
+    document.querySelectorAll(".service-tab").forEach(tab => {
 
-  const labels = document.querySelectorAll(".booking-form label");
-  labels[0].childNodes[0].textContent = pageArabic.name;
-  labels[1].childNodes[0].textContent = pageArabic.phone;
-  labels[2].childNodes[0].textContent = pageArabic.category;
-  labels[3].childNodes[0].textContent = pageArabic.date;
-  labels[4].childNodes[0].textContent = pageArabic.time;
-  labels[5].childNodes[0].textContent = pageArabic.notes;
+        tab.classList.toggle(
+            "active",
+            tab.dataset.category === category
+        );
 
-  document.querySelector('input[name="name"]').placeholder = pageArabic.placeholderName;
-  document.querySelector('input[name="phone"]').placeholder = pageArabic.placeholderPhone;
-  document.querySelector('textarea[name="notes"]').placeholder = pageArabic.placeholderNotes;
+        tab.setAttribute(
+            "aria-selected",
+            tab.dataset.category === category ? "true" : "false"
+        );
 
-  const timeSelect = document.querySelector('select[name="time"]');
-  timeSelect.options[0].text = pageArabic.selectTime;
-  timeSelect.options[1].text = pageArabic.morning;
-  timeSelect.options[2].text = pageArabic.afternoon;
-  timeSelect.options[3].text = pageArabic.evening;
+        tab.textContent =
+            language === "ar"
+            ? (categoryArabic[tab.dataset.category] || tab.dataset.category)
+            : tab.dataset.category;
 
-  document.querySelector(".booking-form button").textContent = pageArabic.submit;
-  document.querySelector(".form-disclaimer").textContent = pageArabic.disclaimer;
+    });
 
-  document.querySelector(".footer-links a:first-child").textContent = pageArabic.backTop;
-  document.querySelector(".footer-links a:nth-child(2)").textContent = pageArabic.services;
-  document.querySelector(".footer-links a:nth-child(3)").textContent = pageArabic.appointments;
-  document.querySelector(".footer>p").textContent = pageArabic.footerTagline;
+    observeReveals();
+}
 
-  document.querySelector(".brand-name small").textContent = "أظافر · شعر · سبا · نادي";
-  document.querySelector(".footer .brand-name small").textContent = "أظافر · شعر · سبا · نادي";
 
-  document.querySelectorAll(".gift-card h3").forEach((heading, index) => {
-    const giftTranslations = [
-      "بطاقة هدية مع ضيافة",
-      "باقة عيد الميلاد",
-      "باقة العروس",
-      "باقة التخرج"
+// CREATE CATEGORY BUTTONS
+
+Object.keys(menuData).forEach((category, index) => {
+
+    const button = document.createElement("button");
+
+    button.className = "service-tab";
+    button.type = "button";
+    button.dataset.category = category;
+
+    button.textContent = category;
+
+    button.addEventListener("click", () => {
+        renderServices(category);
+    });
+
+    tabs.appendChild(button);
+
+    const option = document.createElement("option");
+
+    option.value = category;
+    option.textContent = category;
+
+    bookingCategory.appendChild(option);
+
+});
+
+
+// LANGUAGE SWITCHING
+
+function applyLanguage(lang) {
+
+    language = lang;
+
+    const ar = lang === "ar";
+
+    document.documentElement.lang = ar ? "ar" : "en";
+    document.documentElement.dir = ar ? "rtl" : "ltr";
+
+    document.body.classList.toggle("arabic", ar);
+
+
+    // ENGLISH
+
+    if (!ar) {
+
+        document.querySelector(".announcement").innerHTML =
+            'A moment for yourself. A ritual of beauty. <span>✦</span>';
+
+        const links = document.querySelectorAll(".navigation a");
+
+        [
+            "Our Story",
+            "Services",
+            "The Experience",
+            "Gift Cards",
+            "Book an Appointment"
+        ].forEach((text, index) => {
+            links[index].textContent = text;
+        });
+
+
+        document.querySelector(".hero .eyebrow").textContent =
+            "BEAUTY · WELLNESS · YOU";
+
+        document.querySelector(".hero h1").innerHTML =
+            "Where beauty<br><em>becomes a ritual.</em>";
+
+        document.querySelector(".hero-copy").textContent =
+            "An elevated escape designed to help you slow down, feel renewed and leave glowing.";
+
+        document.querySelector(".hero-actions .button").textContent =
+            "Explore our services";
+
+        document.querySelector(".hero-actions .text-link").textContent =
+            "Reserve your moment ↗";
+
+        document.querySelector(".hero-side-note").textContent =
+            "YOUR SANCTUARY FOR SELF-CARE";
+
+
+        document.querySelector(".intro-label").innerHTML =
+            "<span>01</span> OUR PHILOSOPHY";
+
+        document.querySelector(".intro-main .eyebrow").textContent =
+            "WELCOME TO BEAUTIQUE";
+
+        document.querySelector(".intro-main h2").innerHTML =
+            "Beauty is more than<br>what you <em>see.</em>";
+
+        document.querySelector(".intro-copy p").textContent =
+            "Discover a considered world of beauty and wellbeing. From the finishing touch of a perfect manicure to restorative spa rituals and energising movement, every detail is designed around you.";
+
+        document.querySelector(".intro-copy a").textContent =
+            "Discover Beautique ↗";
+
+
+        document.querySelector(".section-heading .eyebrow").textContent =
+            "THE BEAUTIQUE MENU";
+
+        document.querySelector(".section-heading h2").innerHTML =
+            "Our <em>services</em>";
+
+        document.querySelector(".section-note").innerHTML =
+            "Explore our treatments, rituals<br>and little moments of luxury.";
+
+        document.querySelector(".price-note").textContent =
+            "Prices shown in Saudi Riyals (SR). Services marked ‘from’ may vary according to hair length, style or treatment requirements.";
+
+
+        document.querySelector(".feature-panel .eyebrow").textContent =
+            "THE BEAUTIQUE EXPERIENCE";
+
+        document.querySelector(".feature-panel h2").innerHTML =
+            "A little luxury.<br><em>A lot of you.</em>";
+
+        document.querySelector(".feature-panel p:not(.eyebrow)").textContent =
+            "Soft lighting, thoughtful details, and a menu created to make every visit feel like a reset. Come for a treatment. Stay for the feeling.";
+
+        document.querySelector(".feature-panel a").textContent =
+            "Plan your visit";
+
+
+        document.querySelector(".gift .eyebrow").textContent =
+            "GIVE THE GIFT OF BEAUTY";
+
+        document.querySelector(".gift h2").innerHTML =
+            "Thoughtful gifts.<br><em>Beautiful moments.</em>";
+
+        document.querySelector(".gift-copy>p:not(.eyebrow)").textContent =
+            "Celebrate birthdays, brides, graduations or simply someone who deserves a little care.";
+
+        document.querySelector(".gift-footnote").textContent =
+            "Cake or flower orders should be arranged at least 24 hours in advance.";
+
+
+        document.querySelector(".booking-intro .eyebrow").textContent =
+            "YOUR MOMENT STARTS HERE";
+
+        document.querySelector(".booking h2").innerHTML =
+            "Make time for<br><em>yourself.</em>";
+
+        document.querySelector(".booking-intro>p:not(.eyebrow)").textContent =
+            "Send us your preferred treatment and time. Our team can confirm your appointment details.";
+
+        document.querySelector(".booking-detail p").innerHTML =
+            "Choose your treatment<br>Tell us your preferred date<br>We'll get back to you to confirm";
+
+
+        setFormEnglish();
+
+        document.querySelector(".booking-form button").textContent =
+            "Request an appointment ↗";
+
+        document.querySelector(".form-disclaimer").textContent =
+            "Demo form: connect this form to the salon's booking system, WhatsApp or email to receive real requests.";
+
+
+        document.querySelectorAll(".gift-card h3").forEach((heading, index) => {
+
+            heading.textContent = [
+                "Gift Card + Welcoming Treat",
+                "Birthday Package",
+                "Bride Package",
+                "Graduation Package"
+            ][index];
+
+        });
+
+        document.querySelectorAll(".gift-card span").forEach((span, index) => {
+
+            span.textContent = [
+                "01 / GIFT",
+                "02 / CELEBRATION",
+                "03 / BRIDAL",
+                "04 / ACHIEVEMENT"
+            ][index];
+
+        });
+
+
+        const footerLinks = document.querySelectorAll(".footer-links a");
+
+        [
+            "Back to top ↑",
+            "Services",
+            "Appointments"
+        ].forEach((text, index) => {
+            footerLinks[index].textContent = text;
+        });
+
+        document.querySelector(".footer>p").textContent =
+            "Beauty. Wellness. A moment for you.";
+
+        document.querySelectorAll(".brand-name small").forEach(element => {
+            element.textContent = "NAIL · HAIR · SPA · GYM";
+        });
+
+        languageSwitch.textContent = "🇸🇦 العربية";
+
+    }
+
+
+    // ARABIC
+
+    else {
+
+        document.querySelector(".announcement").textContent =
+            translations.announcement;
+
+        const links = document.querySelectorAll(".navigation a");
+
+        translations.nav.forEach((text, index) => {
+            links[index].textContent = text;
+        });
+
+
+        document.querySelector(".hero .eyebrow").textContent =
+            translations.heroEyebrow;
+
+        document.querySelector(".hero h1").innerHTML =
+            translations.heroTitle;
+
+        document.querySelector(".hero-copy").textContent =
+            translations.heroCopy;
+
+        document.querySelector(".hero-actions .button").textContent =
+            translations.heroButton;
+
+        document.querySelector(".hero-actions .text-link").textContent =
+            translations.heroLink;
+
+        document.querySelector(".hero-side-note").textContent =
+            translations.heroSide;
+
+
+        document.querySelector(".intro-label").innerHTML =
+            "<span>01</span> " + translations.introLabel;
+
+        document.querySelector(".intro-main .eyebrow").textContent =
+            translations.introEyebrow;
+
+        document.querySelector(".intro-main h2").innerHTML =
+            translations.introTitle;
+
+        document.querySelector(".intro-copy p").textContent =
+            translations.introCopy;
+
+        document.querySelector(".intro-copy a").textContent =
+            translations.introLink;
+
+
+        document.querySelector(".section-heading .eyebrow").textContent =
+            translations.menuEyebrow;
+
+        document.querySelector(".section-heading h2").innerHTML =
+            translations.servicesTitle;
+
+        document.querySelector(".section-note").innerHTML =
+            translations.sectionNote;
+
+        document.querySelector(".price-note").textContent =
+            translations.priceNote;
+
+
+        document.querySelector(".feature-panel .eyebrow").textContent =
+            translations.featureEyebrow;
+
+        document.querySelector(".feature-panel h2").innerHTML =
+            translations.featureTitle;
+
+        document.querySelector(".feature-panel p:not(.eyebrow)").textContent =
+            translations.featureCopy;
+
+        document.querySelector(".feature-panel a").textContent =
+            translations.featureLink;
+
+
+        document.querySelector(".gift .eyebrow").textContent =
+            translations.giftEyebrow;
+
+        document.querySelector(".gift h2").innerHTML =
+            translations.giftTitle;
+
+        document.querySelector(".gift-copy>p:not(.eyebrow)").textContent =
+            translations.giftCopy;
+
+        document.querySelector(".gift-footnote").textContent =
+            translations.giftFoot;
+
+
+        document.querySelectorAll(".gift-card h3").forEach((heading, index) => {
+            heading.textContent = translations.giftNames[index];
+        });
+
+        document.querySelectorAll(".gift-card span").forEach((span, index) => {
+            span.textContent = translations.giftLabels[index];
+        });
+
+
+        document.querySelector(".booking-intro .eyebrow").textContent =
+            translations.bookingEyebrow;
+
+        document.querySelector(".booking h2").innerHTML =
+            translations.bookingTitle;
+
+        document.querySelector(".booking-intro>p:not(.eyebrow)").textContent =
+            translations.bookingCopy;
+
+        document.querySelector(".booking-detail p").innerHTML =
+            translations.bookingDetail;
+
+
+        setFormArabic();
+
+        document.querySelector(".booking-form button").textContent =
+            translations.submit;
+
+        document.querySelector(".form-disclaimer").textContent =
+            translations.disclaimer;
+
+
+        const footerLinks = document.querySelectorAll(".footer-links a");
+
+        translations.footerLinks.forEach((text, index) => {
+            footerLinks[index].textContent = text;
+        });
+
+        document.querySelector(".footer>p").textContent =
+            translations.footerTagline;
+
+        document.querySelectorAll(".brand-name small").forEach(element => {
+            element.textContent = "أظافر · شعر · سبا · نادي";
+        });
+
+        languageSwitch.textContent = "🇬🇧 English";
+
+    }
+
+
+    // UPDATE SERVICES
+
+    renderServices(selectedCategory);
+
+    bookingCategory.querySelectorAll("option").forEach(option => {
+
+        option.textContent = ar
+            ? (categoryArabic[option.value] || option.value)
+            : option.value;
+
+    });
+
+}
+
+
+// FORM TRANSLATIONS
+
+function setFormEnglish() {
+
+    const labels = document.querySelectorAll(".booking-form label");
+
+    const text = [
+        "Your name",
+        "Phone number",
+        "Service category",
+        "Preferred date",
+        "Preferred time",
+        "Anything you'd like us to know?"
     ];
-    heading.textContent = giftTranslations[index];
-  });
 
-  document.querySelectorAll(".gift-card span").forEach((span, index) => {
-    const giftLabels = ["هدية ٠١", "احتفال ٠٢", "عروس ٠٣", "إنجاز ٠٤"];
-    span.textContent = giftLabels[index];
-  });
+    labels.forEach((label, index) => {
 
-  languageSwitch.textContent = "English";
-  refreshServiceTranslations();
+        const first = label.childNodes[0];
+
+        if (first && first.nodeType === 3) {
+            first.textContent = text[index];
+        }
+
+    });
+
+    document.querySelector('input[name="name"]').placeholder =
+        "Full name";
+
+    document.querySelector('input[name="phone"]').placeholder =
+        "+966 ...";
+
+    document.querySelector('textarea[name="notes"]').placeholder =
+        "Optional notes";
+
+    const time = document.querySelector('select[name="time"]');
+
+    [
+        "Select a time",
+        "Morning",
+        "Afternoon",
+        "Evening"
+    ].forEach((text, index) => {
+        time.options[index].text = text;
+    });
+
 }
 
-function refreshServiceTranslations() {
-  const isArabic = currentLanguage === "ar";
 
-  document.querySelectorAll(".service-tab").forEach(button => {
-    const original = button.dataset.category;
-    button.textContent = isArabic ? categoryArabic[original] : original;
-  });
+function setFormArabic() {
 
-  document.querySelectorAll(".service-card h3").forEach(heading => {
-    const original = heading.dataset.original || heading.textContent;
-    heading.dataset.original = original;
-    heading.textContent = isArabic ? (serviceArabic[original] || original) : original;
-  });
+    const labels = document.querySelectorAll(".booking-form label");
 
-  const bookingOptions = [...bookingCategory.options];
-  bookingOptions.forEach(option => {
-    const original = option.dataset.original || option.textContent;
-    option.dataset.original = original;
-    option.textContent = isArabic ? (categoryArabic[original] || original) : original;
-  });
+    translations.labels.forEach((text, index) => {
+
+        const first = labels[index].childNodes[0];
+
+        if (first && first.nodeType === 3) {
+            first.textContent = text;
+        }
+
+    });
+
+    document.querySelector('input[name="name"]').placeholder =
+        translations.placeholders[0];
+
+    document.querySelector('input[name="phone"]').placeholder =
+        translations.placeholders[1];
+
+    document.querySelector('textarea[name="notes"]').placeholder =
+        translations.placeholders[2];
+
+    const time = document.querySelector('select[name="time"]');
+
+    translations.times.forEach((text, index) => {
+        time.options[index].text = text;
+    });
+
 }
 
-// Remember selection
-document.querySelectorAll(".country-option").forEach(button => {
-  button.addEventListener("click", () => {
-    currentLanguage = button.dataset.language;
-    localStorage.setItem("beautiqueLanguage", currentLanguage);
-    localStorage.setItem("beautiqueCountry", button.dataset.country);
+
+// LANGUAGE POPUP BUTTONS
+
+document.querySelectorAll(".language-option").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        language = button.dataset.language;
+
+        localStorage.setItem("beautiqueLanguage", language);
+
+        languageOverlay.classList.add("hidden");
+
+        applyLanguage(language);
+
+    });
+
+});
+
+
+// HEADER LANGUAGE SWITCH
+
+languageSwitch.addEventListener("click", () => {
+
+    const nextLanguage = language === "en" ? "ar" : "en";
+
+    localStorage.setItem("beautiqueLanguage", nextLanguage);
+
+    applyLanguage(nextLanguage);
+
+});
+
+
+// SHOW LANGUAGE POPUP ONLY FIRST VISIT
+
+if (!localStorage.getItem("beautiqueLanguage")) {
+
+    languageOverlay.classList.remove("hidden");
+
+} else {
 
     languageOverlay.classList.add("hidden");
-    translateStaticPage();
-    refreshServiceTranslations();
-  });
-});
 
-// Language switch button
-languageSwitch.addEventListener("click", () => {
-  currentLanguage = currentLanguage === "en" ? "ar" : "en";
-  localStorage.setItem("beautiqueLanguage", currentLanguage);
-  translateStaticPage();
-});
+    applyLanguage(language);
 
-// Show selector only on first visit
-if (!localStorage.getItem("beautiqueLanguage")) {
-  languageOverlay.classList.remove("hidden");
-} else {
-  languageOverlay.classList.add("hidden");
-  if (currentLanguage === "ar") {
-    translateStaticPage();
-  }
 }
 
-tabs.addEventListener("click", () => {
-  refreshServiceTranslations();
+
+// MOBILE MENU
+
+const toggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".navigation");
+
+toggle.addEventListener("click", () => {
+
+    const open = nav.classList.toggle("open");
+
+    toggle.setAttribute("aria-expanded", open);
+
 });
+
+nav.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        nav.classList.remove("open");
+
+        toggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+
+// COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+// MINIMUM BOOKING DATE
+
+const dateField = document.querySelector('input[name="date"]');
+
+dateField.min = new Date().toISOString().split("T")[0];
+
+
+// BOOKING FORM DEMO
+
+document.getElementById("bookingForm").addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const data = new FormData(event.currentTarget);
+
+    document.getElementById("formMessage").textContent =
+        language === "ar"
+        ? `شكراً ${data.get("name")}! تم تسجيل طلبك التجريبي لخدمة ${bookingCategory.options[bookingCategory.selectedIndex].text}. النموذج لا يرسل حجوزات فعلية بعد.`
+        : `Thank you, ${data.get("name")}! Your request for ${data.get("category")} has been noted. This demo form does not send bookings yet—connect it to the salon's booking service to receive requests.`;
+
+    event.currentTarget.reset();
+
+});
+
+
+// SERVICE CARD ANIMATION
+
+function observeReveals() {
+
+    const items = document.querySelectorAll(".service-card.reveal:not(.visible)");
+
+    if (!("IntersectionObserver" in window)) {
+
+        items.forEach(item => item.classList.add("visible"));
+
+        return;
+
+    }
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: .08
+    });
+
+    items.forEach(item => observer.observe(item));
+
+}
