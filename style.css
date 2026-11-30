@@ -1,0 +1,34 @@
+.gift{background:var(--olive-dark);color:#f5f3e9}
+.gift .eyebrow{color:#c6cbb2}
+.gift-copy{max-width:700px}
+.gift h2 em{color:#c6cbb2}
+.gift-copy>p:not(.eyebrow){color:#d4d7cb;font-size:13px;line-height:1.8;max-width:450px}
+.gift-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}
+.gift-card{border:1px solid rgba(255,255,255,.22);padding:25px 20px;min-height:170px;transition:background .25s}
+.gift-card:hover{background:rgba(255,255,255,.07)}
+.gift-card span{font-size:9px;letter-spacing:.15em;color:#c6cbb2}
+.gift-card h3{font-size:20px;line-height:1.25;margin:24px 0}
+.gift-card p{font-size:11px;letter-spacing:.15em}
+.gift-footnote{font-size:10px;color:#c6cbb2;margin-top:25px}
+.booking{display:grid;grid-template-columns:1fr 1fr;gap:8vw}
+.booking-intro>p:not(.eyebrow){font-size:13px;line-height:1.8;color:var(--muted);max-width:400px}
+.booking-detail{display:flex;gap:14px;margin-top:30px;color:var(--olive)}
+.booking-detail p{font-size:11px;line-height:1.9;color:var(--muted)}
+.booking-form{display:flex;flex-direction:column;gap:17px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.booking-form label{display:flex;flex-direction:column;gap:8px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#686b61}
+.booking-form input,.booking-form select,.booking-form textarea{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:12px 0;color:var(--ink);outline:none;font-size:12px;letter-spacing:normal;text-transform:none}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{border-color:var(--olive)}
+.booking-form textarea{resize:vertical}
+.form-message{font-size:12px;color:var(--olive-dark);margin:0}
+.form-disclaimer{font-size:9px;color:#898b81;line-height:1.6}
+.footer{padding:45px 8vw;background:#e6e5dc;display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
+.footer-links{display:flex;gap:20px;font-size:10px}
+.footer>p{font-size:10px;color:var(--muted);letter-spacing:.08em}
+.footer>small{font-size:9px;color:var(--muted)}
+/* entrance animations */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.navigation{gap:16px}.navigation a{font-size:10px}.intro{grid-template-columns:1fr 1.5fr}.intro-copy{grid-column:2}.gift-cards{grid-template-columns:repeat(2,1fr)}.section{padding:80px 6vw}}
+@media(max-width:700px){.site-header{height:75px;padding:0 5vw}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:75px;left:0;right:0;background:var(--paper);padding:24px 6vw 30px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.navigation.open{display:flex}.navigation a{padding:9px 0}.navigation .nav-book{text-align:center;padding:13px}.hero{min-height:600px;height:80vh}.hero-content{margin-left:5%;padding-right:7%}.hero h1{font-size:clamp(45px,13vw,68px)}.hero-side-note{display:none}.intro{grid-template-columns:1fr;gap:15px}.intro-copy{grid-column:auto;padding-top:0}.section-heading{align-items:flex-start;gap:20px;flex-direction:column}.service-grid{grid-template-columns:1fr 1fr}.service-card{padding:18px 15px;min-height:120px}.service-card h3{font-size:17px}.feature{grid-template-columns:1fr}.feature-photo{min-height:350px}.feature-panel{padding:65px 7vw}.booking{grid-template-columns:1fr;gap:45px}.form-row{grid-template-columns:1fr}.footer{flex-direction:column;align-items:flex-start}.footer-links{flex-wrap:wrap}.gift-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.service-grid{grid-template-columns:1fr}.gift-cards{grid-template-columns:1fr}.gift-card{min-height:auto}.gift-card h3{margin:14px 0}.service-tabs{gap:5px}.service-tab{padding:8px 10px;font-size:9px}}
