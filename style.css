@@ -32,3 +32,158 @@
 @media(max-width:900px){.navigation{gap:16px}.navigation a{font-size:10px}.intro{grid-template-columns:1fr 1.5fr}.intro-copy{grid-column:2}.gift-cards{grid-template-columns:repeat(2,1fr)}.section{padding:80px 6vw}}
 @media(max-width:700px){.site-header{height:75px;padding:0 5vw}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:75px;left:0;right:0;background:var(--paper);padding:24px 6vw 30px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.navigation.open{display:flex}.navigation a{padding:9px 0}.navigation .nav-book{text-align:center;padding:13px}.hero{min-height:600px;height:80vh}.hero-content{margin-left:5%;padding-right:7%}.hero h1{font-size:clamp(45px,13vw,68px)}.hero-side-note{display:none}.intro{grid-template-columns:1fr;gap:15px}.intro-copy{grid-column:auto;padding-top:0}.section-heading{align-items:flex-start;gap:20px;flex-direction:column}.service-grid{grid-template-columns:1fr 1fr}.service-card{padding:18px 15px;min-height:120px}.service-card h3{font-size:17px}.feature{grid-template-columns:1fr}.feature-photo{min-height:350px}.feature-panel{padding:65px 7vw}.booking{grid-template-columns:1fr;gap:45px}.form-row{grid-template-columns:1fr}.footer{flex-direction:column;align-items:flex-start}.footer-links{flex-wrap:wrap}.gift-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.service-grid{grid-template-columns:1fr}.gift-cards{grid-template-columns:1fr}.gift-card{min-height:auto}.gift-card h3{margin:14px 0}.service-tabs{gap:5px}.service-tab{padding:8px 10px;font-size:9px}}
+
+/* COUNTRY AND LANGUAGE SELECTOR */
+.language-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(25, 34, 26, 0.75);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.language-overlay.hidden {
+  display: none;
+}
+
+.language-box {
+  width: 100%;
+  max-width: 430px;
+  background: var(--paper);
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.language-box .brand-mark {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.language-box h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin: 15px 0;
+}
+
+.language-box > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.country-option {
+  width: 100%;
+  padding: 16px;
+  margin: 7px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.country-option span {
+  flex: 1;
+}
+
+.country-option small {
+  color: var(--muted);
+}
+
+.country-option:hover {
+  background: var(--cream);
+  border-color: var(--olive);
+}
+
+.language-switch {
+  background: transparent;
+  border: 1px solid var(--olive);
+  padding: 10px 13px;
+  cursor: pointer;
+  color: var(--olive-dark);
+  font-size: 12px;
+}
+
+body.arabic {
+  direction: rtl;
+  font-family: "Noto Sans Arabic", sans-serif;
+}
+
+body.arabic h1,
+body.arabic h2,
+body.arabic h3,
+body.arabic .brand-name {
+  font-family: "Noto Naskh Arabic", serif;
+}
+
+body.arabic .navigation,
+body.arabic .hero-content,
+body.arabic .intro,
+body.arabic .section-heading,
+body.arabic .booking,
+body.arabic .footer {
+  direction: rtl;
+}
+
+body.arabic .hero-content {
+  margin-left: 0;
+  margin-right: 10%;
+}
+
+body.arabic .hero-image {
+  background-image:
+    linear-gradient(270deg, rgba(23,31,24,.66), rgba(23,31,24,.15)),
+    url("https://images.unsplash.com/photo-1600940274113-6b3b5f7f5a9a?auto=format&fit=crop&w=2000&q=85");
+}
+
+body.arabic .hero-side-note {
+  right: auto;
+  left: 4%;
+}
+
+body.arabic .intro-label span {
+  margin-right: 0;
+  margin-left: 12px;
+}
+
+body.arabic .service-tabs {
+  direction: rtl;
+}
+
+body.arabic .service-card {
+  text-align: right;
+}
+
+body.arabic .booking-form label {
+  text-align: right;
+}
+
+body.arabic .country-option {
+  direction: rtl;
+  text-align: right;
+}
+
+body.arabic .hero-actions {
+  direction: rtl;
+}
+
+body.arabic .footer-links {
+  direction: rtl;
+}
+
+@media(max-width:700px) {
+  body.arabic .hero-content {
+    margin-right: 5%;
+  }
+
+  body.arabic .navigation {
+    align-items: stretch;
+  }
+}

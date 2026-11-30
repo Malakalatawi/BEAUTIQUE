@@ -8,10 +8,13 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
+
+  <button class="language-switch" id="languageSwitch">
+  العربية
+</button>
 </head>
 
 <body>
@@ -417,4 +420,32 @@
   <script src="script.js"></script>
 
 </body>
+
+  <!-- country selector -->
+
+<div class="language-overlay" id="languageOverlay">
+  <div class="language-box">
+    <span class="brand-mark">B</span>
+    <p class="eyebrow">BEAUTIQUE</p>
+    <h2 id="welcomeTitle">Welcome to Beautique</h2>
+    <p id="welcomeText">Please select your country</p>
+
+    <button class="country-option" data-language="en" data-country="Ireland">
+      🇮🇪 <span>Ireland</span> <small>English</small>
+    </button>
+
+    <button class="country-option" data-language="en" data-country="United States">
+      🇺🇸 <span>United States</span> <small>English</small>
+    </button>
+
+    <button class="country-option" data-language="ar" data-country="Saudi Arabia">
+      🇸🇦 <span>Saudi Arabia</span> <small>العربية</small>
+    </button>
+
+    <button class="country-option" data-language="en" data-country="Other">
+      🌍 <span>Other countries</span> <small>English</small>
+    </button>
+  </div>
+</div>
+
 </html>
